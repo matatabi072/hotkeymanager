@@ -1,0 +1,36 @@
+# Microsoft Edge ショートカット テンプレート
+# 出典: https://support.microsoft.com/en-us/microsoft-edge/keyboard-shortcuts-in-microsoft-edge-50d3edab-30d9-c7e4-21ce-37fe2713cfad
+ctrl+t	NewTab	新しいタブ	タブ・ウィンドウ
+ctrl+w	CloseTab	タブを閉じる	タブ・ウィンドウ
+ctrl+shift+t	ReopenClosedTab	閉じたタブを開き直す	タブ・ウィンドウ
+ctrl+n	NewWindow	新しいウィンドウ	タブ・ウィンドウ
+ctrl+shift+n	NewInPrivate	新しい InPrivate ウィンドウ	タブ・ウィンドウ
+ctrl+tab	NextTab	次のタブへ	タブ・ウィンドウ
+ctrl+shift+tab	PrevTab	前のタブへ	タブ・ウィンドウ
+ctrl+1	Tab1	1 番目のタブへ	タブ・ウィンドウ	Ctrl+2〜8 も同様
+ctrl+9	LastTab	最後のタブへ	タブ・ウィンドウ
+ctrl+l	FocusAddressBar	アドレスバーに移動	アドレスバー
+ctrl+d	AddFavorite	現在のページをお気に入りに追加	お気に入り・履歴
+ctrl+shift+d	AddAllFavorites	全タブをお気に入りに追加	お気に入り・履歴
+ctrl+shift+o	Favorites	お気に入りを開く	お気に入り・履歴
+ctrl+shift+b	ToggleFavoritesBar	お気に入りバーの表示切り替え	お気に入り・履歴
+ctrl+h	History	履歴を開く	お気に入り・履歴
+ctrl+j	Downloads	ダウンロードを開く	お気に入り・履歴
+ctrl+shift+delete	ClearBrowsingData	閲覧データをクリア	お気に入り・履歴
+ctrl+shift+y	Collections	コレクションを開く	Edge 固有
+ctrl+shift+u	ReadAloud	音声で読み上げる	Edge 固有
+f9	ImmersiveReader	イマーシブリーダー	Edge 固有
+ctrl+f	FindInPage	ページ内検索	検索
+f5	Reload	再読み込み	ページ
+ctrl+shift+r	HardReload	キャッシュを無視して再読み込み	ページ
+ctrl+p	Print	印刷	ページ
+ctrl+s	SavePage	ページを保存	ページ
+ctrl+u	ViewSource	ページのソースを表示	ページ
+ctrl+;	ZoomIn	ズームイン	ページ	JISでは「+」相当の;キー（公式表記: Ctrl+Plus）
+ctrl+-	ZoomOut	ズームアウト	ページ
+ctrl+0	ZoomReset	ズームをリセット	ページ
+f11	FullScreen	全画面表示の切り替え	ページ
+f12	DevTools	開発者ツール	開発
+alt+left	Back	前のページへ戻る	ナビゲーション
+alt+right	Forward	次のページへ進む	ナビゲーション
+alt+home	HomePage	ホームページを開く	ナビゲーション

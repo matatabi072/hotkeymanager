@@ -1,0 +1,23 @@
+# Microsoft Teams ショートカット テンプレート
+# 出典: https://support.microsoft.com/en-us/office/keyboard-shortcuts-for-microsoft-teams-2e8e2a70-e8d8-4a19-949b-4c36dd5292d2
+ctrl+e	Search	検索	全般
+ctrl+.	ShowShortcuts	ショートカット一覧を表示	全般
+ctrl+,	OpenSettings	設定を開く	全般
+ctrl+;	ZoomIn	ズームイン	全般	JISでは「+」相当の;キー（公式表記: Ctrl+=）
+ctrl+-	ZoomOut	ズームアウト	全般
+ctrl+0	ZoomReset	ズームをリセット	全般
+ctrl+n	NewChat	新しいチャットを開始	メッセージ
+ctrl+f	FindInChat	現在のチャット内を検索	メッセージ
+alt+shift+o	AttachFile	ファイルを添付	メッセージ
+ctrl+shift+i	MarkImportant	重要としてマーク	メッセージ
+ctrl+enter	SendExpanded	送信（拡張作成ボックス）	メッセージ
+ctrl+r	GoToCompose	作成ボックスへ移動	メッセージ
+ctrl+shift+m	ToggleMute	ミュートの切り替え	会議・通話
+ctrl+space	PushToTalk	押している間だけミュート解除	会議・通話
+ctrl+shift+o	ToggleVideo	カメラの切り替え	会議・通話
+ctrl+shift+k	RaiseHand	挙手・挙手を下げる	会議・通話
+ctrl+shift+e	ShareContent	共有トレイの切り替え	会議・通話
+ctrl+shift+a	AcceptVideoCall	ビデオ通話に応答	会議・通話
+ctrl+shift+s	AcceptAudioCall	音声通話に応答	会議・通話
+ctrl+shift+d	DeclineCall	通話を拒否	会議・通話
+ctrl+shift+h	EndCall	通話を終了	会議・通話

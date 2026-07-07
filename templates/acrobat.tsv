@@ -1,0 +1,28 @@
+# Adobe Acrobat / Acrobat Reader ショートカット テンプレート
+# 注意: 公式ページ (helpx.adobe.com/acrobat/using/keyboard-shortcuts.html) が取得不能だったため、
+# 長年変更されていない基本ショートカットのみの保守的セット。参照時は実機で要確認
+ctrl+o	OpenFile	ファイルを開く	ファイル
+ctrl+w	CloseFile	ファイルを閉じる	ファイル
+ctrl+s	Save	上書き保存	ファイル
+ctrl+shift+s	SaveAs	名前を付けて保存	ファイル
+ctrl+p	Print	印刷	ファイル
+ctrl+d	DocumentProperties	文書のプロパティ	ファイル
+ctrl+f	Find	検索	検索
+ctrl+shift+f	AdvancedSearch	高度な検索	検索
+f3	FindNext	次を検索	検索
+shift+f3	FindPrev	前を検索	検索
+ctrl+shift+n	GoToPage	ページ指定で移動	ナビゲーション
+home	FirstPage	先頭ページへ	ナビゲーション
+end	LastPage	最終ページへ	ナビゲーション
+alt+left	PrevView	前のビューへ戻る	ナビゲーション
+alt+right	NextView	次のビューへ進む	ナビゲーション
+ctrl+;	ZoomIn	ズームイン	表示	JISでは「+」相当の;キー（公式表記: Ctrl+Plus）
+ctrl+-	ZoomOut	ズームアウト	表示
+ctrl+0	FitPage	ページ全体を表示	表示
+ctrl+1	ActualSize	100% 表示	表示
+ctrl+2	FitWidth	幅に合わせて表示	表示
+ctrl+l	FullScreen	フルスクリーンモード	表示	Esc で解除
+ctrl+h	ReadMode	閲覧モードの切り替え	表示
+ctrl+shift+;	RotateCW	表示を時計回りに回転	表示	JISでは「+」相当の;キー（公式表記: Ctrl+Shift+Plus）
+ctrl+shift+-	RotateCCW	表示を反時計回りに回転	表示
+ctrl+k	Preferences	環境設定	その他

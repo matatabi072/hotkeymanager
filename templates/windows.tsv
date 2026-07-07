@@ -1,0 +1,60 @@
+# Windows 標準ショートカット テンプレート
+# 出典: https://support.microsoft.com/en-us/windows/keyboard-shortcuts-in-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec
+# 形式: キー<TAB>ID<TAB>機能名<TAB>カテゴリ<TAB>説明(省略可)
+win+e	OpenExplorer	エクスプローラーを開く	システム
+win+d	ShowDesktop	デスクトップの表示/非表示	デスクトップ
+win+l	LockPC	PC をロック	システム
+win+i	OpenSettings	設定を開く	システム
+win+a	QuickSettings	クイック設定を開く	システム
+win+n	NotificationCenter	通知センターとカレンダー	システム
+win+s	Search	検索を開く	システム
+win+r	RunDialog	ファイル名を指定して実行	システム
+win+m	MinimizeAll	すべてのウィンドウを最小化	ウィンドウ操作
+win+shift+m	RestoreMinimized	最小化したウィンドウを元に戻す	ウィンドウ操作
+win+v	ClipboardHistory	クリップボード履歴	システム
+win+.	EmojiPanel	絵文字パネル	システム
+win+p	ProjectSettings	画面の投影モード切り替え	システム
+win+k	Cast	ワイヤレスディスプレイへ接続	システム
+win+x	QuickLinkMenu	クイックリンクメニュー	システム
+win+t	CycleTaskbar	タスクバーのアプリを順に選択	ウィンドウ操作
+win+tab	TaskView	タスクビューを開く	ウィンドウ操作
+alt+tab	SwitchApps	アプリを切り替え	ウィンドウ操作
+alt+f4	CloseWindow	ウィンドウを閉じる	ウィンドウ操作
+alt+esc	CycleWindows	開いた順にウィンドウを切り替え	ウィンドウ操作
+win+up	MaximizeWindow	ウィンドウを最大化	ウィンドウ操作
+win+down	MinimizeWindow	ウィンドウを最小化	ウィンドウ操作
+win+left	SnapLeft	ウィンドウを左半分にスナップ	ウィンドウ操作
+win+right	SnapRight	ウィンドウを右半分にスナップ	ウィンドウ操作
+win+home	MinimizeOthers	アクティブ以外を最小化	ウィンドウ操作
+win+shift+left	MoveToLeftMonitor	ウィンドウを左のモニターへ移動	ウィンドウ操作
+win+shift+right	MoveToRightMonitor	ウィンドウを右のモニターへ移動	ウィンドウ操作
+win+z	SnapLayouts	スナップレイアウトを開く	ウィンドウ操作	Windows 11
+win+shift+s	SnipRegion	範囲を指定してスクリーンショット	スクリーンショット
+printscreen	CaptureScreen	画面全体をクリップボードへ	スクリーンショット	設定により Snipping Tool 起動
+alt+printscreen	CaptureWindow	アクティブウィンドウをクリップボードへ	スクリーンショット
+win+printscreen	CaptureToFile	全画面を撮影してファイルに保存	スクリーンショット
+win+shift+r	RecordRegion	画面領域を録画（Snipping Tool）	スクリーンショット	Windows 11
+win+g	GameBar	ゲームバーを開く	スクリーンショット
+win+ctrl+d	NewVirtualDesktop	仮想デスクトップを作成	仮想デスクトップ
+win+ctrl+left	PrevVirtualDesktop	左の仮想デスクトップへ切り替え	仮想デスクトップ
+win+ctrl+right	NextVirtualDesktop	右の仮想デスクトップへ切り替え	仮想デスクトップ
+win+ctrl+f4	CloseVirtualDesktop	現在の仮想デスクトップを閉じる	仮想デスクトップ
+ctrl+shift+esc	TaskManager	タスクマネージャーを開く	システム
+win+pause	SystemAbout	システムのバージョン情報	システム
+win+;	MagnifierZoomIn	拡大鏡でズームイン	アクセシビリティ	JISでは「+」相当の;キー（公式表記: Win+Plus）
+win+-	MagnifierZoomOut	拡大鏡でズームアウト	アクセシビリティ
+win+esc	MagnifierClose	拡大鏡を終了	アクセシビリティ
+win+ctrl+shift+b	RestartGraphics	画面が固まった時の復帰（グラフィック再起動）	システム
+win+space	SwitchInputLanguage	入力言語の切り替え	システム
+f2	ExplorerRename	名前の変更	エクスプローラー
+f5	ExplorerRefresh	最新の情報に更新	エクスプローラー
+alt+enter	ExplorerProperties	プロパティを表示	エクスプローラー
+ctrl+shift+n	ExplorerNewFolder	新しいフォルダーを作成	エクスプローラー
+alt+up	ExplorerUpFolder	1つ上のフォルダーへ	エクスプローラー
+alt+left	ExplorerBack	前のフォルダーへ戻る	エクスプローラー
+alt+right	ExplorerForward	次のフォルダーへ進む	エクスプローラー
+shift+delete	ExplorerDeletePermanent	ごみ箱を経由せず完全削除	エクスプローラー
+shift+f10	ContextMenu	右クリックメニューを表示	エクスプローラー
+alt+p	ExplorerPreviewPane	プレビューウィンドウの表示切り替え	エクスプローラー
+ctrl+t	ExplorerNewTab	新しいタブを開く	エクスプローラー	Windows 11
+ctrl+w	ExplorerCloseTab	タブを閉じる	エクスプローラー	Windows 11

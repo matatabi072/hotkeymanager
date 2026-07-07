@@ -1,0 +1,44 @@
+# Microsoft Word ショートカット テンプレート
+# 出典: https://support.microsoft.com/en-us/office/keyboard-shortcuts-in-word-95ef89dd-7142-4b50-afb2-f762f663ceb2
+ctrl+b	Bold	太字	書式
+ctrl+i	Italic	斜体	書式
+ctrl+u	Underline	下線	書式
+ctrl+shift+d	DoubleUnderline	二重下線	書式
+ctrl+]	GrowFont1pt	フォントサイズを 1pt 拡大	書式
+ctrl+[	ShrinkFont1pt	フォントサイズを 1pt 縮小	書式
+ctrl+l	AlignLeft	左揃え	段落
+ctrl+e	AlignCenter	中央揃え	段落
+ctrl+r	AlignRight	右揃え	段落
+ctrl+j	Justify	両端揃え	段落
+ctrl+1	SingleSpacing	行間 1 行	段落
+ctrl+5	OneHalfSpacing	行間 1.5 行	段落
+ctrl+2	DoubleSpacing	行間 2 行	段落
+ctrl+m	IndentParagraph	インデントを設定	段落
+ctrl+shift+m	RemoveIndent	インデントを解除	段落
+ctrl+t	HangingIndent	ぶら下げインデント	段落
+ctrl+shift+n	NormalStyle	標準スタイルを適用	スタイル
+ctrl+alt+1	Heading1	見出し 1 を適用	スタイル
+ctrl+alt+2	Heading2	見出し 2 を適用	スタイル
+ctrl+alt+3	Heading3	見出し 3 を適用	スタイル
+ctrl+shift+l	BulletList	箇条書きスタイル	スタイル
+f4	Repeat	直前の操作を繰り返す	編集
+ctrl+f	Find	検索	編集
+ctrl+h	Replace	置換	編集
+ctrl+g	GoToDialog	ジャンプ（ページ・行指定）	編集
+ctrl+space	ClearCharFormat	文字書式を解除	書式
+ctrl+alt+c	FormatPainterCopy	書式のコピー（Format Painter）	書式
+shift+f3	ToggleCase	大文字・小文字の切り替え	編集
+ctrl+enter	PageBreak	改ページを挿入	編集
+shift+f5	PrevEditPoint	前回の編集位置へ戻る	ナビゲーション
+ctrl+home	DocStart	文書の先頭へ移動	ナビゲーション
+ctrl+end	DocEnd	文書の末尾へ移動	ナビゲーション
+f7	SpellCheck	スペルチェックと文章校正	校閲
+ctrl+k	InsertHyperlink	ハイパーリンクの挿入	挿入
+ctrl+n	NewDocument	新規文書	ファイル
+ctrl+o	OpenDocument	文書を開く	ファイル
+ctrl+s	Save	上書き保存	ファイル
+f12	SaveAs	名前を付けて保存	ファイル
+ctrl+w	CloseDocument	文書を閉じる	ファイル
+ctrl+p	Print	印刷	ファイル
+ctrl+z	Undo	元に戻す	編集
+ctrl+y	Redo	やり直し	編集

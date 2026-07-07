@@ -1,0 +1,39 @@
+# Google Chrome ショートカット テンプレート
+# 出典: https://support.google.com/chrome/answer/157179
+ctrl+t	NewTab	新しいタブ	タブ・ウィンドウ
+ctrl+w	CloseTab	タブを閉じる	タブ・ウィンドウ
+ctrl+shift+t	ReopenClosedTab	閉じたタブを開き直す	タブ・ウィンドウ
+ctrl+n	NewWindow	新しいウィンドウ	タブ・ウィンドウ
+ctrl+shift+n	NewIncognito	新しいシークレットウィンドウ	タブ・ウィンドウ
+ctrl+shift+w	CloseWindow	ウィンドウを閉じる	タブ・ウィンドウ
+ctrl+tab	NextTab	次のタブへ	タブ・ウィンドウ
+ctrl+shift+tab	PrevTab	前のタブへ	タブ・ウィンドウ
+ctrl+1	Tab1	1 番目のタブへ	タブ・ウィンドウ	Ctrl+2〜8 も同様
+ctrl+9	LastTab	最後のタブへ	タブ・ウィンドウ
+ctrl+l	FocusAddressBar	アドレスバーに移動	アドレスバー
+ctrl+k	SearchFromAddressBar	アドレスバーで検索	アドレスバー
+ctrl+d	BookmarkPage	現在のページをブックマーク	ブックマーク・履歴
+ctrl+shift+d	BookmarkAllTabs	全タブをブックマーク	ブックマーク・履歴
+ctrl+shift+o	BookmarkManager	ブックマークマネージャ	ブックマーク・履歴
+ctrl+shift+b	ToggleBookmarkBar	ブックマークバーの表示切り替え	ブックマーク・履歴
+ctrl+h	History	履歴を開く	ブックマーク・履歴
+ctrl+j	Downloads	ダウンロードを開く	ブックマーク・履歴
+ctrl+shift+delete	ClearBrowsingData	閲覧履歴データの削除	ブックマーク・履歴
+ctrl+f	FindInPage	ページ内検索	検索
+ctrl+g	FindNext	次を検索	検索
+ctrl+shift+g	FindPrev	前を検索	検索
+f5	Reload	再読み込み	ページ
+ctrl+shift+r	HardReload	キャッシュを無視して再読み込み	ページ
+ctrl+p	Print	印刷	ページ
+ctrl+s	SavePage	ページを保存	ページ
+ctrl+u	ViewSource	ページのソースを表示	ページ
+ctrl+;	ZoomIn	ズームイン	ページ	JISでは「+」相当の;キー（公式表記: Ctrl+Plus）
+ctrl+-	ZoomOut	ズームアウト	ページ
+ctrl+0	ZoomReset	ズームをリセット	ページ
+f11	FullScreen	全画面表示の切り替え	ページ
+f12	DevTools	デベロッパーツール	開発
+ctrl+shift+j	DevConsole	デベロッパーツール（コンソール）	開発
+alt+left	Back	前のページへ戻る	ナビゲーション
+alt+right	Forward	次のページへ進む	ナビゲーション
+alt+home	HomePage	ホームページを開く	ナビゲーション
+shift+esc	BrowserTaskManager	ブラウザのタスクマネージャ	その他

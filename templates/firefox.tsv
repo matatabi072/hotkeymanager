@@ -1,0 +1,44 @@
+# Mozilla Firefox ショートカット テンプレート
+# 出典: https://support.mozilla.org/en-US/kb/keyboard-shortcuts-perform-firefox-tasks-quickly
+ctrl+t	NewTab	新しいタブ	タブ・ウィンドウ
+ctrl+w	CloseTab	タブを閉じる	タブ・ウィンドウ
+ctrl+shift+t	ReopenClosedTab	閉じたタブを開き直す	タブ・ウィンドウ
+ctrl+n	NewWindow	新しいウィンドウ	タブ・ウィンドウ
+ctrl+shift+p	NewPrivateWindow	新しいプライベートウィンドウ	タブ・ウィンドウ
+ctrl+shift+w	CloseWindow	ウィンドウを閉じる	タブ・ウィンドウ
+ctrl+pagedown	NextTab	次のタブへ	タブ・ウィンドウ
+ctrl+pageup	PrevTab	前のタブへ	タブ・ウィンドウ
+ctrl+1	Tab1	1 番目のタブへ	タブ・ウィンドウ	Ctrl+2〜8 も同様
+ctrl+9	LastTab	最後のタブへ	タブ・ウィンドウ
+ctrl+m	MuteTab	タブのミュート切り替え	タブ・ウィンドウ
+ctrl+l	FocusAddressBar	アドレスバーに移動	アドレスバー
+ctrl+k	WebSearch	Web 検索	アドレスバー
+ctrl+d	BookmarkPage	現在のページをブックマーク	ブックマーク・履歴
+ctrl+shift+d	BookmarkAllTabs	全タブをブックマーク	ブックマーク・履歴
+ctrl+b	BookmarkSidebar	ブックマークサイドバー	ブックマーク・履歴
+ctrl+shift+o	Library	ブラウジングライブラリー（管理）	ブックマーク・履歴
+ctrl+shift+b	ToggleBookmarkBar	ブックマークツールバーの表示切り替え	ブックマーク・履歴
+ctrl+h	HistorySidebar	履歴サイドバー	ブックマーク・履歴
+ctrl+shift+h	HistoryLibrary	履歴（ライブラリー）	ブックマーク・履歴
+ctrl+j	Downloads	ダウンロードを開く	ブックマーク・履歴
+ctrl+shift+delete	ClearRecentHistory	最近の履歴を消去	ブックマーク・履歴
+ctrl+f	FindInPage	ページ内検索	検索
+f3	FindNext	次を検索	検索
+shift+f3	FindPrev	前を検索	検索
+f5	Reload	再読み込み	ページ
+ctrl+f5	HardReload	キャッシュを無視して再読み込み	ページ
+ctrl+p	Print	印刷	ページ
+ctrl+s	SavePage	ページを保存	ページ
+ctrl+u	ViewSource	ページのソースを表示	ページ
+ctrl+;	ZoomIn	ズームイン	ページ	JISでは「+」相当の;キー（公式表記: Ctrl+Plus）
+ctrl+-	ZoomOut	ズームアウト	ページ
+ctrl+0	ZoomReset	ズームをリセット	ページ
+f11	FullScreen	全画面表示の切り替え	ページ
+ctrl+alt+r	ReaderMode	リーダーモードの切り替え	ページ
+f12	DevTools	開発ツール	開発
+ctrl+shift+k	WebConsole	Web コンソール	開発
+ctrl+shift+s	Screenshot	スクリーンショットを撮影	開発
+alt+left	Back	前のページへ戻る	ナビゲーション
+alt+right	Forward	次のページへ進む	ナビゲーション
+alt+home	HomePage	ホームページを開く	ナビゲーション
+ctrl+shift+a	Addons	アドオンマネージャー	その他
